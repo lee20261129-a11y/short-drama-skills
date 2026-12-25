@@ -21,6 +21,17 @@
 | `short-drama-edit` | 剪辑单、字幕、响度与成片渲染验收 |
 | `short-drama-produce` | 用户确认后按批调用已配置接口做图 / 视频 / 配音 / 配乐 |
 
+## 视频生成与质检补充
+
+新增 4 个工程技能：
+
+- `comfy-local-video`：Comfy-Org 本地 ComfyUI MCP 的视频工作流执行参考；需要对应 MCP 工具连接。
+- `comfyui-preflight`：对 ComfyUI API 工作流做节点/权重预检，不会提交任务。
+- `still-qa`：通过自托管 VLM 检查关键帧和视频抽帧。
+- `shot-qc`：通过 ffmpeg/ffprobe 做视频客观质量检测。阈值需用本项目实际生成样本校准。
+
+新增技能来源与许可记录见 `UPSTREAM-SKILLS.md`。
+
 ## 怎么用
 
 ### 1. 在 ChatGPT 网页里用

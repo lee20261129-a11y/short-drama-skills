@@ -56,6 +56,11 @@ $short-drama-video-prompts 写一条 MiniMax H3 提示词
 - `.agents/skills/short-drama-video-prompts/SKILL.md`
 - `.agents/skills/short-drama-review/SKILL.md`
 
+另外补了两个 404 专用入口：
+
+- **拉片 / 镜头反推**：`.agents/skills/shot-language-404/SKILL.md`（默认忽略对白，只拆时长、景别、运镜、机位、走位、光线、可复用提示词）
+- **线上视频模型索引**：`ONLINE-VIDEO-MODELS.md`（H3、Seedance 2.0/2.5/2.6、Kling 4.0/4.5、Wan 3.0 等该读哪份参考）
+
 ## 和《404室的毛茸茸们》的关系
 
 这个仓库只提供**技能和提示词**。你自己的角色设定、总纲、旧剧本在另一个仓库 `lee20261129-a11y/404-story-studio`，需要时让 ChatGPT 同时读那边作为项目素材即可。

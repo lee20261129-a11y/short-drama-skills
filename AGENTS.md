@@ -18,4 +18,6 @@
 - 写图片提示词：`.agents/skills/short-drama-image-prompts/SKILL.md`
 - 写视频提示词（含 MiniMax H3）：`.agents/skills/short-drama-video-prompts/SKILL.md`
 - 审稿 / 查连戏：`.agents/skills/short-drama-review/SKILL.md`
+- 拉片 / 镜头语言反推：`.agents/skills/shot-language-404/SKILL.md`
 - 拆解对标成片：`.agents/skills/short-drama-breakdown/SKILL.md`
+- 线上视频模型选参考：`ONLINE-VIDEO-MODELS.md`
